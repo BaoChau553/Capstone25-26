@@ -1,0 +1,19 @@
+# Các thư mục chứa kết quả biên dịch
+Debug/
+Release/
+Debug_FLASH/
+Debug_RAM/
+
+# Các file tạm của trình biên dịch
+*.o
+*.d
+*.args
+*.mk
+*.ls
+
+# File tạm của hệ điều hành và IDE
+.settings/
+.project
+.cproject
+Thumbs.db
+Desktop.ini 

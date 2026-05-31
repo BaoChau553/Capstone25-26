@@ -86,7 +86,7 @@ extern "C" {
 /** 
 * @brief This constant used for other modules to check if ADC is present in the project.   
 */
-#define USE_ADC_MODULE              (STD_OFF)
+#define USE_ADC_MODULE              (STD_ON)
 
 /** 
 * @brief This constant used for other modules to check if AE is present in the project.   
@@ -146,7 +146,7 @@ extern "C" {
 /** 
 * @brief This constant used for other modules to check if DIO is present in the project.   
 */
-#define USE_DIO_MODULE              (STD_OFF)
+#define USE_DIO_MODULE              (STD_ON)
 
 /** 
 * @brief This constant used for other modules to check if DPGA is present in the project.   
@@ -351,7 +351,7 @@ extern "C" {
 /** 
 * @brief This constant used for other modules to check if SPI is present in the project.   
 */
-#define USE_SPI_MODULE              (STD_OFF)
+#define USE_SPI_MODULE              (STD_ON)
 
 /** 
 * @brief This constant used for other modules to check if THERMAL is present in the project.   

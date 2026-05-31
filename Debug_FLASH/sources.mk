@@ -24,5 +24,9 @@ Project_Settings/Startup_Code \
 RTD/src \
 board \
 generate/src \
-src \
+src/App/AirbagCAN \
+src/App/AirbagDeploy \
+src/App/AirbagLogic \
+src/App \
+src/CDD \
 

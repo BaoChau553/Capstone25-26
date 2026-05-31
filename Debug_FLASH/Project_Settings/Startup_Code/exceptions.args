@@ -5,6 +5,11 @@
 -DENABLE_FPU
 -DGCC
 -I../RTD/include
+-I"C:/ALL_OTHER_APP/InternFPT/CapstoneProject/Project/Capstone/src/Test"
+-I"C:/ALL_OTHER_APP/InternFPT/CapstoneProject/Project/Capstone/src/CDD"
+-I"C:/ALL_OTHER_APP/InternFPT/CapstoneProject/Project/Capstone/src/App/AirbagCAN"
+-I"C:/ALL_OTHER_APP/InternFPT/CapstoneProject/Project/Capstone/src/App/AirbagDeploy"
+-I"C:/ALL_OTHER_APP/InternFPT/CapstoneProject/Project/Capstone/src/App/AirbagLogic"
 -IC:/ALL_OTHER_APP/InternFPT/CapstoneProject/Project/Capstone/generate/include
 -IC:/ALL_OTHER_APP/InternFPT/CapstoneProject/Project/Capstone/RTD/include
 -IC:/ALL_OTHER_APP/InternFPT/CapstoneProject/Project/Capstone/include

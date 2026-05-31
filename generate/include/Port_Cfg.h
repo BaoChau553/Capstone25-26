@@ -724,10 +724,25 @@ typedef enum
 * @details Get All Symbolic Names from configuration tool
 *
 */
-#define PortConf_PortPin_PortPin_1 0
-#define PortConf_PortPin_PortPin_2 1
-#define PortConf_PortPin_PortPin_3 2
-#define PortConf_PortPin_PortPin_4 3
+#define PortConf_PortPin_PTE4 0
+#define PortConf_PortPin_PTE5 1
+#define PortConf_PortPin_PTC6 2
+#define PortConf_PortPin_PTC7 3
+#define PortConf_PortPin_PTD0 4
+#define PortConf_PortPin_PTD15 5
+#define PortConf_PortPin_PTD16 6
+#define PortConf_PortPin_Safing 18
+#define PortConf_PortPin_PTA2_SDA 7
+#define PortConf_PortPin_PTA3_SCL 8
+#define PortConf_PortPin_PTB2_SCK 9
+#define PortConf_PortPin_PTB3_MISO 10
+#define PortConf_PortPin_PTB4_MOSI 11
+#define PortConf_PortPin_PTB5_CS_ADXL 12
+#define PortConf_PortPin_PTA15_CS_MPU 13
+#define PortConf_PortPin_PTB0_CS_BMP_LEFT 14
+#define PortConf_PortPin_PTE6_CS_BMP_RIGHT 15
+#define PortConf_PortPin_PTB13 16
+#define PortConf_PortPin_PTB12 17
 
 /**
 * @brief Number of available pad modes options
@@ -747,12 +762,12 @@ typedef enum
 /**
 * @brief The maximum number of configured pins
 */
-#define PORT_MAX_CONFIGURED_PADS_U16   ((uint16)4)
+#define PORT_MAX_CONFIGURED_PADS_U16   ((uint16)19)
 
 /**
  * @brief Number of UnUsed pin array
 */
-#define PORT_MAX_UNUSED_PADS_U16    (78U)
+#define PORT_MAX_UNUSED_PADS_U16    (63U)
 
 /**
 * @brief Port driver Pre-Compile configuration switch

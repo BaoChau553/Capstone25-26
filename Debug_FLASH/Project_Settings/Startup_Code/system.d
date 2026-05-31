@@ -7,13 +7,13 @@ Project_Settings/Startup_Code/system.o: \
  C\:/NXP/S32DS.3.6.6/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2M30I0R0/include/CompilerDefinition.h \
  C\:/NXP/S32DS.3.6.6/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2M30I0R0/include/Std_Types.h \
  C\:/NXP/S32DS.3.6.6/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2M30I0R0/include/Platform_Types.h \
- C\:/ALL_OTHER_APP/InternFPT/CapstoneProject/Project/Can_example_S32K144/generate/include/DeviceDefinition.h \
- C\:/ALL_OTHER_APP/InternFPT/CapstoneProject/Project/Can_example_S32K144/generate/include/Soc_Ips.h \
+ C\:/ALL_OTHER_APP/InternFPT/CapstoneProject/Project/Capstone/generate/include/DeviceDefinition.h \
+ C\:/ALL_OTHER_APP/InternFPT/CapstoneProject/Project/Capstone/generate/include/Soc_Ips.h \
  C\:/NXP/S32DS.3.6.6/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2M30I0R0/include/IpVersionMacros.h \
  C\:/NXP/S32DS.3.6.6/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2M30I0R0/include/Reg_eSys.h \
  C\:/NXP/S32DS.3.6.6/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2M30I0R0/include/OsIf_Internal.h \
- C\:/ALL_OTHER_APP/InternFPT/CapstoneProject/Project/Can_example_S32K144/generate/include/OsIf_Cfg.h \
- C\:/ALL_OTHER_APP/InternFPT/CapstoneProject/Project/Can_example_S32K144/generate/include/OsIf_ArchCfg.h \
+ C\:/ALL_OTHER_APP/InternFPT/CapstoneProject/Project/Capstone/generate/include/OsIf_Cfg.h \
+ C\:/ALL_OTHER_APP/InternFPT/CapstoneProject/Project/Capstone/generate/include/OsIf_ArchCfg.h \
  C\:/NXP/S32DS.3.6.6/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2M30I0R0/include/Std_Types.h \
  C\:/NXP/S32DS.3.6.6/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2M30I0R0/header/S32K144_SYSTICK.h \
  C\:/NXP/S32DS.3.6.6/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2M30I0R0/header/S32K144_COMMON.h \
@@ -63,13 +63,13 @@ C\:/NXP/S32DS.3.6.6/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2
 C\:/NXP/S32DS.3.6.6/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2M30I0R0/include/CompilerDefinition.h:
 C\:/NXP/S32DS.3.6.6/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2M30I0R0/include/Std_Types.h:
 C\:/NXP/S32DS.3.6.6/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2M30I0R0/include/Platform_Types.h:
-C\:/ALL_OTHER_APP/InternFPT/CapstoneProject/Project/Can_example_S32K144/generate/include/DeviceDefinition.h:
-C\:/ALL_OTHER_APP/InternFPT/CapstoneProject/Project/Can_example_S32K144/generate/include/Soc_Ips.h:
+C\:/ALL_OTHER_APP/InternFPT/CapstoneProject/Project/Capstone/generate/include/DeviceDefinition.h:
+C\:/ALL_OTHER_APP/InternFPT/CapstoneProject/Project/Capstone/generate/include/Soc_Ips.h:
 C\:/NXP/S32DS.3.6.6/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2M30I0R0/include/IpVersionMacros.h:
 C\:/NXP/S32DS.3.6.6/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2M30I0R0/include/Reg_eSys.h:
 C\:/NXP/S32DS.3.6.6/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2M30I0R0/include/OsIf_Internal.h:
-C\:/ALL_OTHER_APP/InternFPT/CapstoneProject/Project/Can_example_S32K144/generate/include/OsIf_Cfg.h:
-C\:/ALL_OTHER_APP/InternFPT/CapstoneProject/Project/Can_example_S32K144/generate/include/OsIf_ArchCfg.h:
+C\:/ALL_OTHER_APP/InternFPT/CapstoneProject/Project/Capstone/generate/include/OsIf_Cfg.h:
+C\:/ALL_OTHER_APP/InternFPT/CapstoneProject/Project/Capstone/generate/include/OsIf_ArchCfg.h:
 C\:/NXP/S32DS.3.6.6/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2M30I0R0/include/Std_Types.h:
 C\:/NXP/S32DS.3.6.6/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2M30I0R0/header/S32K144_SYSTICK.h:
 C\:/NXP/S32DS.3.6.6/S32DS/software/PlatformSDK_S32K1_S32M24/RTD/BaseNXP_TS_T40D2M30I0R0/header/S32K144_COMMON.h:

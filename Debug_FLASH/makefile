@@ -8,7 +8,11 @@ RM := rm -rf
 
 # All of the sources participating in the build are defined here
 -include sources.mk
--include src/subdir.mk
+-include src/CDD/subdir.mk
+-include src/App/AirbagLogic/subdir.mk
+-include src/App/AirbagDeploy/subdir.mk
+-include src/App/AirbagCAN/subdir.mk
+-include src/App/subdir.mk
 -include generate/src/subdir.mk
 -include board/subdir.mk
 -include RTD/src/subdir.mk

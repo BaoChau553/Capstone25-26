@@ -4,6 +4,11 @@
 
 # Add inputs and outputs from these tool invocations to the build variables 
 C_SRCS += \
+../RTD/src/Adc.c \
+../RTD/src/Adc_Ip.c \
+../RTD/src/Adc_Ip_Irq.c \
+../RTD/src/Adc_Ipw.c \
+../RTD/src/Adc_Ipw_Irq.c \
 ../RTD/src/CDD_Uart.c \
 ../RTD/src/Can_43_FLEXCAN.c \
 ../RTD/src/Can_43_FLEXCAN_Ipw.c \
@@ -23,15 +28,24 @@ C_SRCS += \
 ../RTD/src/Clock_Ip_ProgFreqSwitch.c \
 ../RTD/src/Clock_Ip_Selector.c \
 ../RTD/src/Clock_Ip_Specific.c \
+../RTD/src/Dem.c \
+../RTD/src/Dem_stub.c \
 ../RTD/src/Det.c \
 ../RTD/src/Det_stub.c \
+../RTD/src/Dio.c \
+../RTD/src/Dio_Ipw.c \
 ../RTD/src/EcuM.c \
 ../RTD/src/FlexCAN_Ip.c \
 ../RTD/src/FlexCAN_Ip_HwAccess.c \
 ../RTD/src/FlexCAN_Ip_Irq.c \
+../RTD/src/Flexio_Spi_Ip.c \
+../RTD/src/Flexio_Spi_Ip_Irq.c \
 ../RTD/src/Flexio_Uart_Ip.c \
 ../RTD/src/Flexio_Uart_Ip_Irq.c \
+../RTD/src/Gpio_Dio_Ip.c \
 ../RTD/src/IntCtrl_Ip.c \
+../RTD/src/Lpspi_Ip.c \
+../RTD/src/Lpspi_Ip_Irq.c \
 ../RTD/src/Lpuart_Uart_Ip.c \
 ../RTD/src/Lpuart_Uart_Ip_Irq.c \
 ../RTD/src/Mcu.c \
@@ -43,6 +57,8 @@ C_SRCS += \
 ../RTD/src/OsIf_Timer.c \
 ../RTD/src/OsIf_Timer_System.c \
 ../RTD/src/OsIf_Timer_System_Internal_Systick.c \
+../RTD/src/Pdb_Adc_Ip.c \
+../RTD/src/Pdb_Adc_Ip_Irq.c \
 ../RTD/src/Platform.c \
 ../RTD/src/Platform_Ipw.c \
 ../RTD/src/Port.c \
@@ -59,15 +75,25 @@ C_SRCS += \
 ../RTD/src/Power_Ip_SIM.c \
 ../RTD/src/Power_Ip_SMC.c \
 ../RTD/src/Ram_Ip.c \
+../RTD/src/SchM_Adc.c \
 ../RTD/src/SchM_Can_43_FLEXCAN.c \
+../RTD/src/SchM_Dio.c \
 ../RTD/src/SchM_Mcu.c \
 ../RTD/src/SchM_Platform.c \
 ../RTD/src/SchM_Port.c \
+../RTD/src/SchM_Spi.c \
 ../RTD/src/SchM_Uart.c \
+../RTD/src/Spi.c \
+../RTD/src/Spi_Ipw.c \
 ../RTD/src/System_Ip.c \
 ../RTD/src/Uart_Ipw.c 
 
 OBJS += \
+./RTD/src/Adc.o \
+./RTD/src/Adc_Ip.o \
+./RTD/src/Adc_Ip_Irq.o \
+./RTD/src/Adc_Ipw.o \
+./RTD/src/Adc_Ipw_Irq.o \
 ./RTD/src/CDD_Uart.o \
 ./RTD/src/Can_43_FLEXCAN.o \
 ./RTD/src/Can_43_FLEXCAN_Ipw.o \
@@ -87,15 +113,24 @@ OBJS += \
 ./RTD/src/Clock_Ip_ProgFreqSwitch.o \
 ./RTD/src/Clock_Ip_Selector.o \
 ./RTD/src/Clock_Ip_Specific.o \
+./RTD/src/Dem.o \
+./RTD/src/Dem_stub.o \
 ./RTD/src/Det.o \
 ./RTD/src/Det_stub.o \
+./RTD/src/Dio.o \
+./RTD/src/Dio_Ipw.o \
 ./RTD/src/EcuM.o \
 ./RTD/src/FlexCAN_Ip.o \
 ./RTD/src/FlexCAN_Ip_HwAccess.o \
 ./RTD/src/FlexCAN_Ip_Irq.o \
+./RTD/src/Flexio_Spi_Ip.o \
+./RTD/src/Flexio_Spi_Ip_Irq.o \
 ./RTD/src/Flexio_Uart_Ip.o \
 ./RTD/src/Flexio_Uart_Ip_Irq.o \
+./RTD/src/Gpio_Dio_Ip.o \
 ./RTD/src/IntCtrl_Ip.o \
+./RTD/src/Lpspi_Ip.o \
+./RTD/src/Lpspi_Ip_Irq.o \
 ./RTD/src/Lpuart_Uart_Ip.o \
 ./RTD/src/Lpuart_Uart_Ip_Irq.o \
 ./RTD/src/Mcu.o \
@@ -107,6 +142,8 @@ OBJS += \
 ./RTD/src/OsIf_Timer.o \
 ./RTD/src/OsIf_Timer_System.o \
 ./RTD/src/OsIf_Timer_System_Internal_Systick.o \
+./RTD/src/Pdb_Adc_Ip.o \
+./RTD/src/Pdb_Adc_Ip_Irq.o \
 ./RTD/src/Platform.o \
 ./RTD/src/Platform_Ipw.o \
 ./RTD/src/Port.o \
@@ -123,15 +160,25 @@ OBJS += \
 ./RTD/src/Power_Ip_SIM.o \
 ./RTD/src/Power_Ip_SMC.o \
 ./RTD/src/Ram_Ip.o \
+./RTD/src/SchM_Adc.o \
 ./RTD/src/SchM_Can_43_FLEXCAN.o \
+./RTD/src/SchM_Dio.o \
 ./RTD/src/SchM_Mcu.o \
 ./RTD/src/SchM_Platform.o \
 ./RTD/src/SchM_Port.o \
+./RTD/src/SchM_Spi.o \
 ./RTD/src/SchM_Uart.o \
+./RTD/src/Spi.o \
+./RTD/src/Spi_Ipw.o \
 ./RTD/src/System_Ip.o \
 ./RTD/src/Uart_Ipw.o 
 
 C_DEPS += \
+./RTD/src/Adc.d \
+./RTD/src/Adc_Ip.d \
+./RTD/src/Adc_Ip_Irq.d \
+./RTD/src/Adc_Ipw.d \
+./RTD/src/Adc_Ipw_Irq.d \
 ./RTD/src/CDD_Uart.d \
 ./RTD/src/Can_43_FLEXCAN.d \
 ./RTD/src/Can_43_FLEXCAN_Ipw.d \
@@ -151,15 +198,24 @@ C_DEPS += \
 ./RTD/src/Clock_Ip_ProgFreqSwitch.d \
 ./RTD/src/Clock_Ip_Selector.d \
 ./RTD/src/Clock_Ip_Specific.d \
+./RTD/src/Dem.d \
+./RTD/src/Dem_stub.d \
 ./RTD/src/Det.d \
 ./RTD/src/Det_stub.d \
+./RTD/src/Dio.d \
+./RTD/src/Dio_Ipw.d \
 ./RTD/src/EcuM.d \
 ./RTD/src/FlexCAN_Ip.d \
 ./RTD/src/FlexCAN_Ip_HwAccess.d \
 ./RTD/src/FlexCAN_Ip_Irq.d \
+./RTD/src/Flexio_Spi_Ip.d \
+./RTD/src/Flexio_Spi_Ip_Irq.d \
 ./RTD/src/Flexio_Uart_Ip.d \
 ./RTD/src/Flexio_Uart_Ip_Irq.d \
+./RTD/src/Gpio_Dio_Ip.d \
 ./RTD/src/IntCtrl_Ip.d \
+./RTD/src/Lpspi_Ip.d \
+./RTD/src/Lpspi_Ip_Irq.d \
 ./RTD/src/Lpuart_Uart_Ip.d \
 ./RTD/src/Lpuart_Uart_Ip_Irq.d \
 ./RTD/src/Mcu.d \
@@ -171,6 +227,8 @@ C_DEPS += \
 ./RTD/src/OsIf_Timer.d \
 ./RTD/src/OsIf_Timer_System.d \
 ./RTD/src/OsIf_Timer_System_Internal_Systick.d \
+./RTD/src/Pdb_Adc_Ip.d \
+./RTD/src/Pdb_Adc_Ip_Irq.d \
 ./RTD/src/Platform.d \
 ./RTD/src/Platform_Ipw.d \
 ./RTD/src/Port.d \
@@ -187,11 +245,16 @@ C_DEPS += \
 ./RTD/src/Power_Ip_SIM.d \
 ./RTD/src/Power_Ip_SMC.d \
 ./RTD/src/Ram_Ip.d \
+./RTD/src/SchM_Adc.d \
 ./RTD/src/SchM_Can_43_FLEXCAN.d \
+./RTD/src/SchM_Dio.d \
 ./RTD/src/SchM_Mcu.d \
 ./RTD/src/SchM_Platform.d \
 ./RTD/src/SchM_Port.d \
+./RTD/src/SchM_Spi.d \
 ./RTD/src/SchM_Uart.d \
+./RTD/src/Spi.d \
+./RTD/src/Spi_Ipw.d \
 ./RTD/src/System_Ip.d \
 ./RTD/src/Uart_Ipw.d 
 
@@ -200,7 +263,7 @@ C_DEPS += \
 RTD/src/%.o: ../RTD/src/%.c
 	@echo 'Building file: $<'
 	@echo 'Invoking: Standard S32DS C Compiler'
-	arm-none-eabi-gcc "@RTD/src/CDD_Uart.args" -MMD -MP -MF"$(@:%.o=%.d)" -MT"$@" -o "$@" "$<"
+	arm-none-eabi-gcc "@RTD/src/Adc.args" -MMD -MP -MF"$(@:%.o=%.d)" -MT"$@" -o "$@" "$<"
 	@echo 'Finished building: $<'
 	@echo ' '
 
