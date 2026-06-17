@@ -728,10 +728,15 @@ typedef enum
 #define PortConf_PortPin_PTE5 1
 #define PortConf_PortPin_PTC6 2
 #define PortConf_PortPin_PTC7 3
-#define PortConf_PortPin_PTD0 4
-#define PortConf_PortPin_PTD15 5
-#define PortConf_PortPin_PTD16 6
+#define PortConf_PortPin_LED_Frontal_L 4
+#define PortConf_PortPin_LED_Frontal_R 5
+#define PortConf_PortPin_LED_Side_L 6
 #define PortConf_PortPin_Safing 18
+#define PortConf_PortPin_PTC12 19
+#define PortConf_PortPin_PTC13 20
+#define PortConf_PortPin_LED_Side_R 21
+#define PortConf_PortPin_LED_Curtain_R 22
+#define PortConf_PortPin_LED_Curtain_L 23
 #define PortConf_PortPin_PTA2_SDA 7
 #define PortConf_PortPin_PTA3_SCL 8
 #define PortConf_PortPin_PTB2_SCK 9
@@ -762,12 +767,12 @@ typedef enum
 /**
 * @brief The maximum number of configured pins
 */
-#define PORT_MAX_CONFIGURED_PADS_U16   ((uint16)19)
+#define PORT_MAX_CONFIGURED_PADS_U16   ((uint16)24)
 
 /**
  * @brief Number of UnUsed pin array
 */
-#define PORT_MAX_UNUSED_PADS_U16    (63U)
+#define PORT_MAX_UNUSED_PADS_U16    (58U)
 
 /**
 * @brief Port driver Pre-Compile configuration switch

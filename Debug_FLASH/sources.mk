@@ -20,13 +20,11 @@ C_DEPS :=
 
 # Every subdirectory with source files must be described here
 SUBDIRS := \
+App/src \
+CDD/src \
 Project_Settings/Startup_Code \
 RTD/src \
 board \
 generate/src \
-src/App/AirbagCAN \
-src/App/AirbagDeploy \
-src/App/AirbagLogic \
-src/App \
-src/CDD \
+src \
 

@@ -8,15 +8,13 @@ RM := rm -rf
 
 # All of the sources participating in the build are defined here
 -include sources.mk
--include src/CDD/subdir.mk
--include src/App/AirbagLogic/subdir.mk
--include src/App/AirbagDeploy/subdir.mk
--include src/App/AirbagCAN/subdir.mk
--include src/App/subdir.mk
+-include src/subdir.mk
 -include generate/src/subdir.mk
 -include board/subdir.mk
 -include RTD/src/subdir.mk
 -include Project_Settings/Startup_Code/subdir.mk
+-include CDD/src/subdir.mk
+-include App/src/subdir.mk
 -include subdir.mk
 -include objects.mk
 
@@ -37,7 +35,7 @@ Capstone.siz \
 all: Capstone.elf secondary-outputs
 
 # Tool invocations
-Capstone.elf: $(OBJS) C:/ALL_OTHER_APP/InternFPT/CapstoneProject/Project/Capstone/Project_Settings/Linker_Files/linker_flash_s32k144.ld $(USER_OBJS)
+Capstone.elf: $(OBJS) D:/Do-an-tot-nghiep/Autosar/Capstone/Project_Settings/Linker_Files/linker_flash_s32k144.ld $(USER_OBJS)
 	@echo 'Building target: $@'
 	@echo 'Invoking: Standard S32DS C Linker'
 	arm-none-eabi-gcc -o "Capstone.elf" "@Capstone.args"  $(USER_OBJS)

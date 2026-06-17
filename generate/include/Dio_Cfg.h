@@ -244,25 +244,68 @@ extern "C" {
 */
 #define DioConf_DioPort_DioPort_PTD  ((uint8)0x03U)
 /**
-* @brief          Symbolic name for the channel LED_Frontal_L.
-*
-*/
-#define DioConf_DioChannel_LED_Frontal_L  ((uint16)0x0060U)
-/**
-* @brief          Symbolic name for the channel LED_Side_L.
-*
-*/
-#define DioConf_DioChannel_LED_Side_L  ((uint16)0x006fU)
-/**
-* @brief          Symbolic name for the channel LED_Curtain_L.
-*
-*/
-#define DioConf_DioChannel_LED_Curtain_L  ((uint16)0x0070U)
-/**
 * @brief          Symbolic name for the channel DioChannel_Safing.
 *
 */
 #define DioConf_DioChannel_DioChannel_Safing  ((uint16)0x0071U)
+/* ---------- DioPort_PTC ---------- */
+
+/**
+* @brief          Symbolic name for the port DioPort_PTC.
+*/
+#define DioConf_DioPort_DioPort_PTC  ((uint8)0x02U)
+/**
+* @brief          Symbolic name for the channel Seatbelt_Driver.
+*
+*/
+#define DioConf_DioChannel_Seatbelt_Driver  ((uint16)0x004cU)
+/**
+* @brief          Symbolic name for the channel Seatbelt_Passenger.
+*
+*/
+#define DioConf_DioChannel_Seatbelt_Passenger  ((uint16)0x004dU)
+/* ---------- DioPort_PTB ---------- */
+
+/**
+* @brief          Symbolic name for the port DioPort_PTB.
+*/
+#define DioConf_DioPort_DioPort_PTB  ((uint8)0x01U)
+/**
+* @brief          Symbolic name for the channel LED_Side_L.
+*
+*/
+#define DioConf_DioChannel_LED_Side_L  ((uint16)0x002eU)
+/**
+* @brief          Symbolic name for the channel LED_Side_R.
+*
+*/
+#define DioConf_DioChannel_LED_Side_R  ((uint16)0x002fU)
+/**
+* @brief          Symbolic name for the channel LED_Curtain_L.
+*
+*/
+#define DioConf_DioChannel_LED_Curtain_L  ((uint16)0x0030U)
+/**
+* @brief          Symbolic name for the channel LED_Curtain_R.
+*
+*/
+#define DioConf_DioChannel_LED_Curtain_R  ((uint16)0x0031U)
+/* ---------- DioPort_PTA ---------- */
+
+/**
+* @brief          Symbolic name for the port DioPort_PTA.
+*/
+#define DioConf_DioPort_DioPort_PTA  ((uint8)0x00U)
+/**
+* @brief          Symbolic name for the channel LED_Frontal_L.
+*
+*/
+#define DioConf_DioChannel_LED_Frontal_L  ((uint16)0x0006U)
+/**
+* @brief          Symbolic name for the channel LED_Frontal_R.
+*
+*/
+#define DioConf_DioChannel_LED_Frontal_R  ((uint16)0x0007U)
 
 /*=================================================================================================
 *                                             ENUMS
